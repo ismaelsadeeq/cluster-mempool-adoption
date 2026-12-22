@@ -115,14 +115,14 @@ Across all 37,895 blocks with at least one non-singleton cluster:
 
 ## Files and Refresh Commands
 
-- `results.sqlite`: main scan (943130 to 981151, 38,022 blocks). `results_v1.sqlite` is the earlier pre-exclusion scan kept for comparison.
+- `results.sqlite`: main scan (943130 to 981151, 38,022 blocks). `results_v1.sqlite` was the earlier pre-exclusion scan kept for comparison. Neither database is in this repo; `scan` rebuilds them.
 - `control_2025.sqlite`: June 2025 negative control (899297 to 901296, 2,000 blocks).
 - `report_all.txt`, `report_cluster_evidence.txt`, `report_control_2025.txt`: generated reports.
 - `CHANGELOG.md`: chronological history of bug fixes and verification rounds.
 - `harness/`: differential references (`v30_order`, `v31_order`, `v32_order`), mutants, and unit/regression tests.
 
 ```bash
-python3 -I analyze.py scan --db results.sqlite --workers 4   # also retags and stores labels
+python3 -I analyze.py scan --db results.sqlite --workers 4 --rpc-cookie ~/.bitcoin/.cookie   # also retags and stores labels
 python3 -I analyze.py report --db results.sqlite > report_all.txt
 python3 -I analyze.py report --db results.sqlite --cluster-evidence > report_cluster_evidence.txt
 python3 -I analyze.py report --db control_2025.sqlite > report_control_2025.txt

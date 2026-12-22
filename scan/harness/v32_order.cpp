@@ -34,7 +34,7 @@ int main(int argc, char** argv)
 {
     try {
         if (argc != 2) {
-            std::cerr << "Usage: v31_order <cases.json>\n";
+            std::cerr << "Usage: v32_order <cases.json>\n";
             return 2;
         }
         std::ifstream ifs(argv[1]);

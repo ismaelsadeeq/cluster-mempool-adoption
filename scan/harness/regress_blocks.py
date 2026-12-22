@@ -40,8 +40,10 @@ def main() -> None:
     ap.add_argument("--bin", default=str(ROOT / "block_lin"))
     ap.add_argument("--db", default=str(ROOT / "results.sqlite"))
     ap.add_argument("--controls", type=int, default=15)
+    ap.add_argument("--rpc-url", default="http://127.0.0.1:8332")
+    ap.add_argument("--rpc-cookie", default="/data/bitcoin/.cookie")
     args = ap.parse_args()
-    src = analyze.RpcSource("http://127.0.0.1:8332", "/data/bitcoin/.cookie")
+    src = analyze.RpcSource(args.rpc_url, args.rpc_cookie)
     conn = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True)
     v31 = [h for (h,) in conn.execute("SELECT height FROM blocks WHERE strict_exact_v31 = 1 AND n_disagreeing_pairs_raw >= 100 ORDER BY (height * 2654435761) % 4294967296 LIMIT ?", (args.controls,))]
     v30 = [h for (h,) in conn.execute("SELECT height FROM blocks WHERE strict_exact_v30 = 1 AND n_disagreeing_pairs_raw >= 100 ORDER BY (height * 2654435761) % 4294967296 LIMIT ?", (args.controls,))]

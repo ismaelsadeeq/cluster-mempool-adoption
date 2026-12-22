@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import subprocess
+import sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -168,12 +169,14 @@ def main() -> None:
             print(f"   DIFF {name}: {st}")
 
     if not args.mutants:
-        return
-    print("\n== mutants (each must differ from the reference on at least one case)")
+        sys.exit(1 if n_bad else 0)
+    print(f"\n== L_{args.model} mutants (each must differ from the reference on at least one case)")
     survived = []
-    for binary in sorted(Path(args.mutants).glob("block_lin_*")):
-        if binary.suffix:
-            continue
+    binaries = [b for b in sorted(Path(args.mutants).glob("block_lin_*"))
+                if not b.suffix and b.name.startswith("block_lin_v31_") == (args.model == "v31")]
+    if not binaries:
+        sys.exit(f"no mutant binaries in {args.mutants}; build them with harness/mutate.py first")
+    for binary in binaries:
         mcand, merr = run_jsonl([str(binary), "--order-json", args.cases])
         mstatus = compare(cases, ref, mcand, args.model)
         killers: dict[str, int] = defaultdict(int)
@@ -185,7 +188,8 @@ def main() -> None:
             survived.append(binary.name)
         detail = ", ".join(f"{g}={n}" for g, n in sorted(killers.items())) or "-"
         print(f"   {'CAUGHT ' if caught else 'SURVIVED'} {binary.name[len('block_lin_'):]:28s} {detail}" + (f"  (error: {merr})" if merr else ""))
-    print(f"\n   {len(survived)} mutant(s) survived" + (": " + ", ".join(survived) if survived else ""))
+    print(f"\n   {len(survived)} of {len(binaries)} mutant(s) survived" + (": " + ", ".join(survived) if survived else ""))
+    sys.exit(1 if n_bad or survived else 0)
 
 
 if __name__ == "__main__":

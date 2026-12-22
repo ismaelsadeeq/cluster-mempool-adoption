@@ -300,7 +300,7 @@ Across the 37,895 blocks with a cluster:
 | Out-of-place transactions removed | 44,322 (0.026% of all transactions) |
 | Transactions whose cluster stops voting | 47,545 |
 | Out-of-place transactions per affected block | median 1, 90th percentile 7, max 571 |
-| Blocks matching one model exactly, as mined | 29,903 |
+| Blocks matching one model exactly, as mined | 29,903 (29,899 with at least one disagreeing pair) |
 | Blocks matching one model exactly, after trimming | 37,801 |
 | Blocks with no disagreeing pairs (in both counts above; they match both models trivially) | 4 |
 | Blocks labelled through trimming | 7,768 (2,892 cluster mempool, 4,876 ancestor-set) |

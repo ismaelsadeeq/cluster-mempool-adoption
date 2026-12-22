@@ -1302,7 +1302,7 @@ void RunSelfTest()
     }
 
     // 5. v30 min(ancestor_feerate, own_feerate): P=10 sat/vB, C=1 sat/vB, X=5 sat/vB.
-    // v30 must put P(10), X(5), C(1) — NOT P, C, X.
+    // v30 must put P(10), X(5), C(1), NOT P, C, X.
     {
         auto P = MakeSyntheticTx(40, {}, 1, 1000, 400);
         auto C = MakeSyntheticTx(41, {COutPoint{P.txid, 0}}, 1, 100, 400);

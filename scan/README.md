@@ -86,9 +86,8 @@ If linking needs libevent, pass it with `EXTRA_LIBS`, for example
 Then, with a node for the real-block cases:
 
 ```bash
-harness/check.sh                                                # 555 cases against each reference
 BITCOIN_SRC="$PWD/bitcoin" python3 -I harness/mutate.py --out harness/mutants
-python3 -I harness/run_diff.py --model v31 --cases harness/cases.json --mutants harness/mutants
+harness/check.sh                    # 555 cases against each reference, then every mutant
 ```
 
 ## Run the scan
