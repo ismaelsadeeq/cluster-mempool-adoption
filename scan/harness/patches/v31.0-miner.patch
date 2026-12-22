@@ -1,0 +1,19 @@
+--- a/src/node/miner.cpp
++++ b/src/node/miner.cpp
+@@ -238,6 +238,7 @@
+ 
+ bool BlockAssembler::TestChunkBlockLimits(FeePerWeight chunk_feerate, int64_t chunk_sigops_cost) const
+ {
++    return true; // cluster-adoption harness: capacity only decides inclusion, never order
+     if (nBlockWeight + chunk_feerate.size >= m_options.nBlockMaxWeight) {
+         return false;
+     }
+@@ -252,7 +253,7 @@
+ bool BlockAssembler::TestChunkTransactions(const std::vector<CTxMemPoolEntryRef>& txs) const
+ {
+     for (const auto tx : txs) {
+-        if (!IsFinalTx(tx.get().GetTx(), nHeight, m_lock_time_cutoff)) {
++        if (false && !IsFinalTx(tx.get().GetTx(), nHeight, m_lock_time_cutoff)) { // cluster-adoption harness: mainnet locktimes on regtest
+             return false;
+         }
+     }

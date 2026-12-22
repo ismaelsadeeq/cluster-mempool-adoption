@@ -19,17 +19,15 @@ blocks from a node over RPC.
   caveats.
 
 ## Code
-- `src/extract.py`: pulls the figures' data from the `cluster-adoption` scan and a node over RPC
+- `scan/`: the block scan, both block-builder models and their tests (see [`scan/README.md`](scan/README.md)).
+- `src/extract.py`: pulls the figures' data from the scan and a node over RPC
   into `results/data/`.
 - `src/make_anim.py`: builds the GIFs in `results/figures/` from `results/data/`, frame by frame
   with Pillow.
 
-The scan itself, both block-builder models and their tests live in `cluster-adoption`
-(`block_lin.cpp`, `analyze.py`, `harness/`).
-
 ## Reproduce
 ```bash
-python3 -I src/extract.py --adoption-dir ~/bitcoin-dev/cluster-adoption   # needs a node over RPC
+python3 -I src/extract.py   # needs scan/results.sqlite and a node over RPC
 nix-shell -p python3Packages.pillow dejavu_fonts --run "python3 src/make_anim.py"
 ```
 `results/data/` is committed, so the second step runs without a node.

@@ -250,11 +250,11 @@ Three pools are mixed, each for a different reason.
 
 ## Reproduce
 
-The scan, both models and their tests are in `cluster-adoption` (`block_lin.cpp`, `analyze.py`,
-`harness/`). This repo extracts the figures' data from it and draws them:
+The scan, both models and their tests are in [`scan/`](../scan), with build and test steps in
+[`scan/README.md`](../scan/README.md). The figures' data is extracted from the scan and drawn:
 
 ```bash
-python3 -I src/extract.py --adoption-dir ~/bitcoin-dev/cluster-adoption   # needs a node over RPC
+python3 -I src/extract.py   # needs scan/results.sqlite and a node over RPC
 nix-shell -p python3Packages.pillow dejavu_fonts --run "python3 src/make_anim.py"
 ```
 

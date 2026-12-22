@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract everything the figures need into data/*.json, so rendering needs no node or database.
 
-Inputs: the cluster-adoption scan (results.sqlite, analyze.py, block_lin) and a mainnet node over
+Inputs: the scan in scan/ (results.sqlite, analyze.py, block_lin) and a mainnet node over
 RPC. Run with the system python:  python3 -I src/extract.py [--adoption-dir DIR]
 """
 
@@ -156,7 +156,7 @@ def timeline(analyze, rows: list, window: int = 7, min_blocks: int = 5) -> list[
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--adoption-dir", default=str(Path.home() / "bitcoin-dev" / "cluster-adoption"))
+    ap.add_argument("--adoption-dir", default=str(ROOT / "scan"))
     ap.add_argument("--rpc-url", default="http://127.0.0.1:8332")
     ap.add_argument("--rpc-cookie", default="/data/bitcoin/.cookie")
     args = ap.parse_args()

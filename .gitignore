@@ -1,2 +1,9 @@
 .venv/
 __pycache__/
+*.sqlite
+*.sqlite-*
+scan/block_lin
+scan/gbt.json
+scan/harness/v3?_order
+scan/harness/cases.json
+scan/harness/mutants/
