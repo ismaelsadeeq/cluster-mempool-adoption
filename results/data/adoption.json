@@ -1,0 +1,1109 @@
+{
+ "snapshot_tip": 981151,
+ "snapshot_day": "2026-12-22",
+ "scope": "blocks with at least one non-singleton cluster",
+ "n_scanned": 38022,
+ "n_in_scope": 37895,
+ "difficulty_periods": [
+  {
+   "start_height": 943130,
+   "end_height": 943487,
+   "complete": false,
+   "first_day": "2026-04-01",
+   "last_day": "2026-04-03",
+   "n": 357,
+   "cluster_v31": 0,
+   "ancestor_set": 357,
+   "custom_or_mixed": 0,
+   "inconclusive": 0
+  },
+  {
+   "start_height": 943488,
+   "end_height": 945503,
+   "complete": true,
+   "first_day": "2026-04-03",
+   "last_day": "2026-04-17",
+   "n": 2010,
+   "cluster_v31": 0,
+   "ancestor_set": 2002,
+   "custom_or_mixed": 0,
+   "inconclusive": 8
+  },
+  {
+   "start_height": 945504,
+   "end_height": 947519,
+   "complete": true,
+   "first_day": "2026-04-17",
+   "last_day": "2026-05-02",
+   "n": 2012,
+   "cluster_v31": 5,
+   "ancestor_set": 2003,
+   "custom_or_mixed": 0,
+   "inconclusive": 4
+  },
+  {
+   "start_height": 947520,
+   "end_height": 949535,
+   "complete": true,
+   "first_day": "2026-05-02",
+   "last_day": "2026-05-15",
+   "n": 2010,
+   "cluster_v31": 100,
+   "ancestor_set": 1904,
+   "custom_or_mixed": 0,
+   "inconclusive": 6
+  },
+  {
+   "start_height": 949536,
+   "end_height": 951551,
+   "complete": true,
+   "first_day": "2026-05-15",
+   "last_day": "2026-05-29",
+   "n": 2010,
+   "cluster_v31": 323,
+   "ancestor_set": 1683,
+   "custom_or_mixed": 0,
+   "inconclusive": 4
+  },
+  {
+   "start_height": 951552,
+   "end_height": 953567,
+   "complete": true,
+   "first_day": "2026-05-29",
+   "last_day": "2026-06-14",
+   "n": 2012,
+   "cluster_v31": 432,
+   "ancestor_set": 1580,
+   "custom_or_mixed": 0,
+   "inconclusive": 0
+  },
+  {
+   "start_height": 953568,
+   "end_height": 955583,
+   "complete": true,
+   "first_day": "2026-06-14",
+   "last_day": "2026-06-27",
+   "n": 2007,
+   "cluster_v31": 431,
+   "ancestor_set": 1575,
+   "custom_or_mixed": 0,
+   "inconclusive": 1
+  },
+  {
+   "start_height": 955584,
+   "end_height": 957599,
+   "complete": true,
+   "first_day": "2026-06-27",
+   "last_day": "2026-07-11",
+   "n": 2011,
+   "cluster_v31": 507,
+   "ancestor_set": 1502,
+   "custom_or_mixed": 0,
+   "inconclusive": 2
+  },
+  {
+   "start_height": 957600,
+   "end_height": 959615,
+   "complete": true,
+   "first_day": "2026-07-11",
+   "last_day": "2026-07-25",
+   "n": 2011,
+   "cluster_v31": 577,
+   "ancestor_set": 1434,
+   "custom_or_mixed": 0,
+   "inconclusive": 0
+  },
+  {
+   "start_height": 959616,
+   "end_height": 961631,
+   "complete": true,
+   "first_day": "2026-07-25",
+   "last_day": "2026-08-08",
+   "n": 2005,
+   "cluster_v31": 672,
+   "ancestor_set": 1329,
+   "custom_or_mixed": 0,
+   "inconclusive": 4
+  },
+  {
+   "start_height": 961632,
+   "end_height": 963647,
+   "complete": true,
+   "first_day": "2026-08-08",
+   "last_day": "2026-08-23",
+   "n": 2009,
+   "cluster_v31": 696,
+   "ancestor_set": 1312,
+   "custom_or_mixed": 0,
+   "inconclusive": 1
+  },
+  {
+   "start_height": 963648,
+   "end_height": 965663,
+   "complete": true,
+   "first_day": "2026-08-23",
+   "last_day": "2026-09-05",
+   "n": 2012,
+   "cluster_v31": 703,
+   "ancestor_set": 1306,
+   "custom_or_mixed": 0,
+   "inconclusive": 3
+  },
+  {
+   "start_height": 965664,
+   "end_height": 967679,
+   "complete": true,
+   "first_day": "2026-09-05",
+   "last_day": "2026-09-19",
+   "n": 2009,
+   "cluster_v31": 712,
+   "ancestor_set": 1297,
+   "custom_or_mixed": 0,
+   "inconclusive": 0
+  },
+  {
+   "start_height": 967680,
+   "end_height": 969695,
+   "complete": true,
+   "first_day": "2026-09-19",
+   "last_day": "2026-10-03",
+   "n": 2006,
+   "cluster_v31": 705,
+   "ancestor_set": 1297,
+   "custom_or_mixed": 0,
+   "inconclusive": 4
+  },
+  {
+   "start_height": 969696,
+   "end_height": 971711,
+   "complete": true,
+   "first_day": "2026-10-03",
+   "last_day": "2026-10-16",
+   "n": 2005,
+   "cluster_v31": 692,
+   "ancestor_set": 1308,
+   "custom_or_mixed": 0,
+   "inconclusive": 5
+  },
+  {
+   "start_height": 971712,
+   "end_height": 973727,
+   "complete": true,
+   "first_day": "2026-10-16",
+   "last_day": "2026-10-29",
+   "n": 2011,
+   "cluster_v31": 639,
+   "ancestor_set": 1371,
+   "custom_or_mixed": 0,
+   "inconclusive": 1
+  },
+  {
+   "start_height": 973728,
+   "end_height": 975743,
+   "complete": true,
+   "first_day": "2026-10-29",
+   "last_day": "2026-11-14",
+   "n": 2010,
+   "cluster_v31": 901,
+   "ancestor_set": 1105,
+   "custom_or_mixed": 0,
+   "inconclusive": 4
+  },
+  {
+   "start_height": 975744,
+   "end_height": 977759,
+   "complete": true,
+   "first_day": "2026-11-14",
+   "last_day": "2026-11-27",
+   "n": 2007,
+   "cluster_v31": 1177,
+   "ancestor_set": 819,
+   "custom_or_mixed": 7,
+   "inconclusive": 4
+  },
+  {
+   "start_height": 977760,
+   "end_height": 979775,
+   "complete": true,
+   "first_day": "2026-11-27",
+   "last_day": "2026-12-12",
+   "n": 2010,
+   "cluster_v31": 1161,
+   "ancestor_set": 848,
+   "custom_or_mixed": 0,
+   "inconclusive": 1
+  },
+  {
+   "start_height": 979776,
+   "end_height": 981151,
+   "complete": false,
+   "first_day": "2026-12-12",
+   "last_day": "2026-12-22",
+   "n": 1371,
+   "cluster_v31": 844,
+   "ancestor_set": 527,
+   "custom_or_mixed": 0,
+   "inconclusive": 0
+  }
+ ],
+ "last_2016": {
+  "first_height": 979128,
+  "last_height": 981151,
+  "first_day": "2026-12-07",
+  "last_day": "2026-12-22",
+  "pools": {
+   "Braiins Pool": {
+    "ancestor_set": 36
+   },
+   "AntPool": {
+    "ancestor_set": 424
+   },
+   "Luxor": {
+    "ancestor_set": 108
+   },
+   "SECPOOL": {
+    "ancestor_set": 84
+   },
+   "SpiderPool": {
+    "cluster_v31": 199
+   },
+   "F2Pool": {
+    "cluster_v31": 279
+   },
+   "Foundry USA": {
+    "cluster_v31": 501
+   },
+   "ViaBTC": {
+    "cluster_v31": 149,
+    "ancestor_set": 37
+   },
+   "OCEAN": {
+    "ancestor_set": 28,
+    "cluster_v31": 29
+   },
+   "MARA Pool": {
+    "ancestor_set": 58,
+    "cluster_v31": 54
+   },
+   "Poolin": {
+    "ancestor_set": 4
+   },
+   "WhitePool": {
+    "ancestor_set": 5
+   },
+   "CloverPool": {
+    "ancestor_set": 4
+   },
+   "TrustPool": {
+    "cluster_v31": 5
+   },
+   "Unknown": {
+    "ancestor_set": 4,
+    "cluster_v31": 6
+   },
+   "Public Pool": {
+    "cluster_v31": 1
+   },
+   "Braiins Solo": {
+    "ancestor_set": 1
+   }
+  }
+ },
+ "monthly": {
+  "F2Pool": {
+   "2026-04": {
+    "ancestor_set": 235,
+    "cluster_v31": 5
+   },
+   "2026-05": {
+    "ancestor_set": 139,
+    "cluster_v31": 369
+   },
+   "2026-06": {
+    "cluster_v31": 523
+   },
+   "2026-07": {
+    "cluster_v31": 678
+   },
+   "2026-08": {
+    "cluster_v31": 707
+   },
+   "2026-09": {
+    "cluster_v31": 664
+   },
+   "2026-10": {
+    "cluster_v31": 770
+   },
+   "2026-11": {
+    "cluster_v31": 717,
+    "inconclusive": 1
+   },
+   "2026-12": {
+    "cluster_v31": 430
+   }
+  },
+  "Foundry USA": {
+   "2026-04": {
+    "ancestor_set": 663
+   },
+   "2026-05": {
+    "ancestor_set": 1396
+   },
+   "2026-06": {
+    "ancestor_set": 1060
+   },
+   "2026-07": {
+    "ancestor_set": 1152
+   },
+   "2026-08": {
+    "ancestor_set": 1096
+   },
+   "2026-09": {
+    "ancestor_set": 1123
+   },
+   "2026-10": {
+    "ancestor_set": 1223
+   },
+   "2026-11": {
+    "ancestor_set": 185,
+    "cluster_v31": 858
+   },
+   "2026-12": {
+    "cluster_v31": 681
+   }
+  },
+  "AntPool": {
+   "2026-04": {
+    "ancestor_set": 413
+   },
+   "2026-05": {
+    "ancestor_set": 770
+   },
+   "2026-06": {
+    "ancestor_set": 802,
+    "inconclusive": 1
+   },
+   "2026-07": {
+    "ancestor_set": 798
+   },
+   "2026-08": {
+    "ancestor_set": 838
+   },
+   "2026-09": {
+    "ancestor_set": 872
+   },
+   "2026-10": {
+    "ancestor_set": 960
+   },
+   "2026-11": {
+    "ancestor_set": 862,
+    "inconclusive": 1
+   },
+   "2026-12": {
+    "ancestor_set": 621,
+    "inconclusive": 1
+   }
+  },
+  "SECPOOL": {
+   "2026-04": {
+    "ancestor_set": 102
+   },
+   "2026-05": {
+    "ancestor_set": 206
+   },
+   "2026-06": {
+    "ancestor_set": 174
+   },
+   "2026-07": {
+    "ancestor_set": 170
+   },
+   "2026-08": {
+    "ancestor_set": 179
+   },
+   "2026-09": {
+    "ancestor_set": 196
+   },
+   "2026-10": {
+    "ancestor_set": 195
+   },
+   "2026-11": {
+    "ancestor_set": 156
+   },
+   "2026-12": {
+    "ancestor_set": 119
+   }
+  },
+  "SpiderPool": {
+   "2026-04": {
+    "ancestor_set": 188
+   },
+   "2026-05": {
+    "ancestor_set": 450
+   },
+   "2026-06": {
+    "ancestor_set": 447
+   },
+   "2026-07": {
+    "ancestor_set": 263,
+    "cluster_v31": 89
+   },
+   "2026-08": {
+    "cluster_v31": 416,
+    "ancestor_set": 6
+   },
+   "2026-09": {
+    "cluster_v31": 359
+   },
+   "2026-10": {
+    "cluster_v31": 266
+   },
+   "2026-11": {
+    "cluster_v31": 297,
+    "inconclusive": 1
+   },
+   "2026-12": {
+    "cluster_v31": 271
+   }
+  },
+  "Luxor": {
+   "2026-04": {
+    "ancestor_set": 65
+   },
+   "2026-05": {
+    "ancestor_set": 140
+   },
+   "2026-06": {
+    "ancestor_set": 141
+   },
+   "2026-07": {
+    "ancestor_set": 125
+   },
+   "2026-08": {
+    "ancestor_set": 159
+   },
+   "2026-09": {
+    "ancestor_set": 136
+   },
+   "2026-10": {
+    "ancestor_set": 209
+   },
+   "2026-11": {
+    "ancestor_set": 207
+   },
+   "2026-12": {
+    "ancestor_set": 153
+   }
+  },
+  "OCEAN": {
+   "2026-04": {
+    "ancestor_set": 33
+   },
+   "2026-05": {
+    "ancestor_set": 103,
+    "inconclusive": 5
+   },
+   "2026-06": {
+    "ancestor_set": 117
+   },
+   "2026-07": {
+    "ancestor_set": 115,
+    "inconclusive": 1,
+    "cluster_v31": 16
+   },
+   "2026-08": {
+    "ancestor_set": 93,
+    "cluster_v31": 30,
+    "inconclusive": 2
+   },
+   "2026-09": {
+    "ancestor_set": 76,
+    "inconclusive": 1,
+    "cluster_v31": 31
+   },
+   "2026-10": {
+    "ancestor_set": 110,
+    "cluster_v31": 29,
+    "inconclusive": 3
+   },
+   "2026-11": {
+    "ancestor_set": 115,
+    "cluster_v31": 52,
+    "inconclusive": 1
+   },
+   "2026-12": {
+    "ancestor_set": 41,
+    "cluster_v31": 45
+   }
+  },
+  "ViaBTC": {
+   "2026-04": {
+    "ancestor_set": 208,
+    "inconclusive": 3
+   },
+   "2026-05": {
+    "ancestor_set": 289,
+    "inconclusive": 5,
+    "cluster_v31": 118
+   },
+   "2026-06": {
+    "cluster_v31": 353
+   },
+   "2026-07": {
+    "cluster_v31": 395
+   },
+   "2026-08": {
+    "cluster_v31": 357,
+    "ancestor_set": 7
+   },
+   "2026-09": {
+    "cluster_v31": 384,
+    "ancestor_set": 8
+   },
+   "2026-10": {
+    "cluster_v31": 419,
+    "ancestor_set": 12
+   },
+   "2026-11": {
+    "cluster_v31": 290,
+    "ancestor_set": 71,
+    "inconclusive": 3
+   },
+   "2026-12": {
+    "cluster_v31": 213,
+    "ancestor_set": 51
+   }
+  },
+  "MARA Pool": {
+   "2026-04": {
+    "ancestor_set": 116,
+    "inconclusive": 2
+   },
+   "2026-05": {
+    "ancestor_set": 233,
+    "inconclusive": 1
+   },
+   "2026-06": {
+    "ancestor_set": 252
+   },
+   "2026-07": {
+    "ancestor_set": 196,
+    "inconclusive": 1
+   },
+   "2026-08": {
+    "ancestor_set": 211,
+    "inconclusive": 2
+   },
+   "2026-09": {
+    "ancestor_set": 225,
+    "inconclusive": 2
+   },
+   "2026-10": {
+    "ancestor_set": 216,
+    "inconclusive": 5
+   },
+   "2026-11": {
+    "ancestor_set": 204,
+    "cluster_v31": 12,
+    "custom_or_mixed": 7
+   },
+   "2026-12": {
+    "ancestor_set": 113,
+    "cluster_v31": 63
+   }
+  },
+  "Braiins Pool": {
+   "2026-04": {
+    "ancestor_set": 31
+   },
+   "2026-05": {
+    "ancestor_set": 64
+   },
+   "2026-06": {
+    "ancestor_set": 73
+   },
+   "2026-07": {
+    "ancestor_set": 64
+   },
+   "2026-08": {
+    "ancestor_set": 82
+   },
+   "2026-09": {
+    "ancestor_set": 63
+   },
+   "2026-10": {
+    "ancestor_set": 73
+   },
+   "2026-11": {
+    "ancestor_set": 64
+   },
+   "2026-12": {
+    "ancestor_set": 45
+   }
+  },
+  "CloverPool": {
+   "2026-04": {
+    "ancestor_set": 7
+   },
+   "2026-05": {
+    "ancestor_set": 11
+   },
+   "2026-06": {
+    "ancestor_set": 16
+   },
+   "2026-07": {
+    "ancestor_set": 38
+   },
+   "2026-08": {
+    "ancestor_set": 61
+   },
+   "2026-09": {
+    "ancestor_set": 58
+   },
+   "2026-10": {
+    "inconclusive": 1,
+    "ancestor_set": 44
+   },
+   "2026-11": {
+    "ancestor_set": 26
+   },
+   "2026-12": {
+    "ancestor_set": 7
+   }
+  },
+  "Binance Pool": {
+   "2026-04": {
+    "ancestor_set": 58
+   },
+   "2026-05": {
+    "ancestor_set": 72
+   },
+   "2026-06": {
+    "ancestor_set": 65
+   },
+   "2026-07": {
+    "ancestor_set": 78
+   },
+   "2026-08": {
+    "ancestor_set": 92,
+    "inconclusive": 1
+   },
+   "2026-09": {
+    "ancestor_set": 74,
+    "inconclusive": 1
+   },
+   "2026-10": {
+    "ancestor_set": 37
+   },
+   "2026-11": {
+    "ancestor_set": 1
+   }
+  },
+  "SBI Crypto": {
+   "2026-04": {
+    "ancestor_set": 51,
+    "inconclusive": 1
+   },
+   "2026-05": {
+    "ancestor_set": 100
+   },
+   "2026-06": {
+    "ancestor_set": 87,
+    "inconclusive": 1
+   },
+   "2026-07": {
+    "ancestor_set": 52
+   }
+  },
+  "NiceHash": {
+   "2026-04": {
+    "ancestor_set": 4
+   },
+   "2026-05": {
+    "ancestor_set": 3
+   },
+   "2026-06": {
+    "ancestor_set": 9
+   },
+   "2026-07": {
+    "ancestor_set": 5
+   },
+   "2026-08": {
+    "ancestor_set": 27,
+    "cluster_v31": 15
+   },
+   "2026-09": {
+    "cluster_v31": 60
+   },
+   "2026-10": {
+    "cluster_v31": 18
+   }
+  },
+  "WhitePool": {
+   "2026-04": {
+    "ancestor_set": 8
+   },
+   "2026-05": {
+    "ancestor_set": 10
+   },
+   "2026-06": {
+    "ancestor_set": 2
+   },
+   "2026-07": {
+    "ancestor_set": 20
+   },
+   "2026-08": {
+    "ancestor_set": 10
+   },
+   "2026-09": {
+    "ancestor_set": 9
+   },
+   "2026-10": {
+    "ancestor_set": 13
+   },
+   "2026-11": {
+    "ancestor_set": 4
+   },
+   "2026-12": {
+    "ancestor_set": 5
+   }
+  },
+  "ULTIMUSPOOL": {
+   "2026-04": {
+    "ancestor_set": 12
+   },
+   "2026-05": {
+    "ancestor_set": 21
+   },
+   "2026-06": {
+    "ancestor_set": 18
+   },
+   "2026-07": {
+    "ancestor_set": 9
+   },
+   "2026-08": {
+    "ancestor_set": 3
+   },
+   "2026-09": {
+    "ancestor_set": 5
+   }
+  },
+  "Poolin": {
+   "2026-04": {
+    "ancestor_set": 7
+   },
+   "2026-05": {
+    "ancestor_set": 9
+   },
+   "2026-06": {
+    "ancestor_set": 11
+   },
+   "2026-07": {
+    "ancestor_set": 12
+   },
+   "2026-08": {
+    "ancestor_set": 16
+   },
+   "2026-09": {
+    "ancestor_set": 7
+   },
+   "2026-10": {
+    "ancestor_set": 10
+   },
+   "2026-11": {
+    "ancestor_set": 12
+   },
+   "2026-12": {
+    "ancestor_set": 6
+   }
+  },
+  "RedRock Pool": {
+   "2026-04": {
+    "ancestor_set": 1
+   },
+   "2026-05": {
+    "ancestor_set": 6
+   },
+   "2026-06": {
+    "ancestor_set": 2
+   },
+   "2026-07": {
+    "ancestor_set": 1
+   }
+  },
+  "Parasite": {
+   "2026-04": {
+    "ancestor_set": 1
+   },
+   "2026-06": {
+    "cluster_v31": 1
+   },
+   "2026-07": {
+    "cluster_v31": 2
+   }
+  },
+  "Innopolis Tech": {
+   "2026-04": {
+    "ancestor_set": 6
+   },
+   "2026-05": {
+    "ancestor_set": 9
+   },
+   "2026-06": {
+    "ancestor_set": 9
+   }
+  },
+  "Unknown": {
+   "2026-04": {
+    "ancestor_set": 2
+   },
+   "2026-05": {
+    "ancestor_set": 8
+   },
+   "2026-06": {
+    "ancestor_set": 8
+   },
+   "2026-07": {
+    "ancestor_set": 3
+   },
+   "2026-08": {
+    "ancestor_set": 4,
+    "cluster_v31": 1
+   },
+   "2026-09": {
+    "ancestor_set": 3
+   },
+   "2026-10": {
+    "ancestor_set": 4,
+    "cluster_v31": 11
+   },
+   "2026-11": {
+    "cluster_v31": 13,
+    "ancestor_set": 3
+   },
+   "2026-12": {
+    "ancestor_set": 6,
+    "cluster_v31": 6
+   }
+  },
+  "Public Pool": {
+   "2026-04": {
+    "ancestor_set": 1
+   },
+   "2026-05": {
+    "ancestor_set": 1
+   },
+   "2026-07": {
+    "cluster_v31": 1
+   },
+   "2026-11": {
+    "cluster_v31": 1
+   },
+   "2026-12": {
+    "cluster_v31": 1
+   }
+  },
+  "Braiins Solo": {
+   "2026-04": {
+    "ancestor_set": 1
+   },
+   "2026-05": {
+    "ancestor_set": 1
+   },
+   "2026-09": {
+    "ancestor_set": 1
+   },
+   "2026-10": {
+    "ancestor_set": 1
+   },
+   "2026-11": {
+    "ancestor_set": 1
+   },
+   "2026-12": {
+    "ancestor_set": 1
+   }
+  },
+  "TrustPool": {
+   "2026-05": {
+    "ancestor_set": 5,
+    "cluster_v31": 6
+   },
+   "2026-06": {
+    "cluster_v31": 37
+   },
+   "2026-07": {
+    "cluster_v31": 42
+   },
+   "2026-08": {
+    "cluster_v31": 45
+   },
+   "2026-09": {
+    "cluster_v31": 37
+   },
+   "2026-10": {
+    "cluster_v31": 23
+   },
+   "2026-11": {
+    "cluster_v31": 26
+   },
+   "2026-12": {
+    "cluster_v31": 8
+   }
+  },
+  "Mining-Dutch": {
+   "2026-05": {
+    "cluster_v31": 1
+   },
+   "2026-06": {
+    "cluster_v31": 1
+   },
+   "2026-07": {
+    "cluster_v31": 1
+   },
+   "2026-08": {
+    "cluster_v31": 1
+   }
+  },
+  "Solo CK": {
+   "2026-05": {
+    "cluster_v31": 1
+   },
+   "2026-06": {
+    "cluster_v31": 1
+   },
+   "2026-07": {
+    "cluster_v31": 1
+   },
+   "2026-08": {
+    "cluster_v31": 1
+   },
+   "2026-10": {
+    "cluster_v31": 1
+   },
+   "2026-11": {
+    "cluster_v31": 5
+   }
+  },
+  "DMND": {
+   "2026-06": {
+    "ancestor_set": 1
+   }
+  },
+  "FutureBit Apollo Solo": {
+   "2026-10": {
+    "cluster_v31": 1
+   }
+  },
+  "2Miners": {
+   "2026-11": {
+    "cluster_v31": 1
+   }
+  }
+ },
+ "timeline": [
+  {
+   "pool": "F2Pool",
+   "first_v31": "2026-04-24",
+   "majority_from": "2026-05-14",
+   "full_from": "2026-05-17",
+   "conclusive_blocks": 5237
+  },
+  {
+   "pool": "ViaBTC",
+   "first_v31": "2026-05-12",
+   "majority_from": "2026-05-27",
+   "full_from": null,
+   "conclusive_blocks": 3175
+  },
+  {
+   "pool": "Mining-Dutch",
+   "first_v31": "2026-05-20",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 4
+  },
+  {
+   "pool": "TrustPool",
+   "first_v31": "2026-05-27",
+   "majority_from": "2026-05-30",
+   "full_from": "2026-05-30",
+   "conclusive_blocks": 229
+  },
+  {
+   "pool": "Solo CK",
+   "first_v31": "2026-05-28",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 10
+  },
+  {
+   "pool": "Parasite",
+   "first_v31": "2026-06-22",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 4
+  },
+  {
+   "pool": "SpiderPool",
+   "first_v31": "2026-07-04",
+   "majority_from": "2026-07-31",
+   "full_from": "2026-08-05",
+   "conclusive_blocks": 3052
+  },
+  {
+   "pool": "OCEAN",
+   "first_v31": "2026-07-10",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 1006
+  },
+  {
+   "pool": "Public Pool",
+   "first_v31": "2026-07-10",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 5
+  },
+  {
+   "pool": "Unknown",
+   "first_v31": "2026-08-20",
+   "majority_from": "2026-12-14",
+   "full_from": null,
+   "conclusive_blocks": 72
+  },
+  {
+   "pool": "NiceHash",
+   "first_v31": "2026-08-26",
+   "majority_from": "2026-08-28",
+   "full_from": "2026-09-01",
+   "conclusive_blocks": 141
+  },
+  {
+   "pool": "FutureBit Apollo Solo",
+   "first_v31": "2026-10-26",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 1
+  },
+  {
+   "pool": "Foundry USA",
+   "first_v31": "2026-11-03",
+   "majority_from": "2026-11-09",
+   "full_from": "2026-11-16",
+   "conclusive_blocks": 9437
+  },
+  {
+   "pool": "MARA Pool",
+   "first_v31": "2026-11-11",
+   "majority_from": "2026-12-17",
+   "full_from": null,
+   "conclusive_blocks": 1841
+  },
+  {
+   "pool": "2Miners",
+   "first_v31": "2026-11-29",
+   "majority_from": null,
+   "full_from": null,
+   "conclusive_blocks": 1
+  }
+ ]
+}
